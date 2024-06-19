@@ -1,4 +1,3 @@
-<br />
 
 ## 🤔 What kind of work
 
